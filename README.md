@@ -1,6 +1,7 @@
 # Typst Thesis Template
 
 A thesis template for Typst, set up for the Cooper Union's title and signature pages. Works for any major.
+`Sample render.pdf` is an example with some filler text so you can see what it looks like!
 
 ## Getting started
 
